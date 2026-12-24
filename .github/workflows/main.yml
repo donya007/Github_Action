@@ -1,0 +1,21 @@
+name: My First WorkFlow
+
+on: workflow_dispatch
+
+Jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Step 1
+        run: echo "hello Developer"
+        
+      - name: Step 2
+        run: echo "Wellcome to GitHub Action"
+
+      - name: Step 3
+        run: echo "I am learning devops"
+        
+  # second-job:
+
+  
+  # third-job:
